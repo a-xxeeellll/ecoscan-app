@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'screens/login_screen.dart';
 import 'screens/home_screen.dart';
 
 void main() => runApp(const EcoScanApp());
@@ -12,7 +13,11 @@ class EcoScanApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: "EcoScan",
       theme: ThemeData(primarySwatch: Colors.green),
-      home: const PantallaInicio(),
+      initialRoute: "/",
+      routes: {
+        "/": (context) => const PantallaLogin(),
+        "/inicio": (context) => const PantallaInicio(),
+      },
     );
   }
 }
