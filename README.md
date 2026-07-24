@@ -1,17 +1,37 @@
-# ecoscan
+# EcoScan - Pantalla 1: Inicio
 
-A new Flutter project.
+## Descripción general
 
-## Getting Started
+EcoScan es una aplicación móvil desarrollada en Flutter que permite reportar
+problemas ambientales de la comunidad (basura, baches, grafitis, fugas de
+agua, luminarias dañadas, árboles caídos, etc.) mediante fotografía,
+geolocalización y descripción.
 
-This project is a starting point for a Flutter application.
+Esta entrega corresponde a la **Pantalla 1: Inicio (home_screen)**, la pantalla principal
+que ve el usuario al entrar a la app.
 
-A few resources to get you started if this is your first Flutter project:
+## Funcionalidad de la Pantalla de Inicio
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Header superior con degradado verde y borde curvo, con el
+  nombre de la app.
+- Un botón de **cerrar sesión** en la esquina superior derecha, que borra la
+  sesión guardada (`SessionService` / `shared_preferences`) y regresa a la
+  pantalla de Login.
+- Una tarjeta flotante con **3 estadísticas**: total de reportes, pendientes
+  y atendidos (datos de ejemplo, ya que todavía no hay base de datos
+  conectada).
+- Una sección de **"Acciones rápidas"** con una cuadrícula (`GridView`) de
+  4 tarjetas: Ver Reportes, Ver Mapa, Basura y Baches. Cada una tiene su
+  propio ícono y color.
+- Un botón flotante extendido (**"Nuevo Reporte"**) para crear un reporte
+  nuevo.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Por ahora los botones de navegación (Ver Reportes, Ver Mapa, las tarjetas de
+categoría y "Nuevo Reporte") están marcados con `// TODO` porque las
+pantallas de destino todavía no están desarrolladas; esta entrega cubre
+solo la Pantalla 1.
+
+
+## Equipo
+
+- Axel Roberto Flores Moreno

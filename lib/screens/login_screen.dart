@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import '../servicios/session_service.dart';
 
-
 // PantallaLogin
 //
 // StatefulWidget porque necesitamos guardar en memoria lo que el usuario
@@ -79,7 +78,8 @@ class _PantallaLoginState extends State<PantallaLogin> {
       // consultando una base de datos o un servidor.
       await Future.delayed(const Duration(milliseconds: 600));
 
-      final bool esValido = usuario == _usuarioValido && password == _passwordValida;
+      final bool esValido =
+          usuario == _usuarioValido && password == _passwordValida;
 
       if (!esValido) {
         throw 'Usuario o contraseña incorrectos.';
@@ -97,7 +97,10 @@ class _PantallaLoginState extends State<PantallaLogin> {
     } catch (e) {
       // ignore: use_build_context_synchronously
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text(e.toString()), backgroundColor: Colors.redAccent),
+        SnackBar(
+          content: Text(e.toString()),
+          backgroundColor: Colors.redAccent,
+        ),
       );
     } finally {
       if (mounted) {
@@ -129,7 +132,10 @@ class _PantallaLoginState extends State<PantallaLogin> {
                     const SizedBox(height: 20),
                     const Text(
                       "Bienvenido a EcoScan",
-                      style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
+                      style: TextStyle(
+                        fontSize: 22,
+                        fontWeight: FontWeight.bold,
+                      ),
                     ),
                     const SizedBox(height: 30),
 
