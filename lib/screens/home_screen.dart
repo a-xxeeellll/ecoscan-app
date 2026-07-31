@@ -164,6 +164,14 @@ class PantallaInicio extends StatelessWidget {
                       color: Colors.orange,
                       onTap: () {},
                     ),
+                    _TarjetaAccion(
+                      icono: Icons.air,
+                      titulo: "Calidad del Aire",
+                      color: Colors.teal,
+                      onTap: () {
+                        Navigator.pushNamed(context, "/calidad-aire");
+                      },
+                    ),
                   ],
                 ),
               ]),
