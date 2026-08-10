@@ -50,6 +50,13 @@ class PantallaInicio extends StatelessWidget {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: const [
                             Text(
+                              "Hola 👋",
+                              style: TextStyle(
+                                fontSize: 16,
+                                color: Colors.white70,
+                              ),
+                            ),
+                            Text(
                               "EcoScan",
                               style: TextStyle(
                                 fontSize: 28,
@@ -126,8 +133,7 @@ class PantallaInicio extends StatelessWidget {
                 ),
                 const SizedBox(height: 14),
 
-                // Grid de accesos rápidos por categoría, en vez de
-                // botones simples uno debajo del otro.
+                // Grid de accesos rápidos por categoría.
                 GridView.count(
                   crossAxisCount: 2,
                   shrinkWrap: true,
@@ -141,7 +147,7 @@ class PantallaInicio extends StatelessWidget {
                       titulo: "Ver Reportes",
                       color: const Color(0xFF2E7D32),
                       onTap: () {
-                        // TODO: navegar a la pantalla "Lista de Reportes".
+                        Navigator.pushNamed(context, "/lista-reportes");
                       },
                     ),
                     _TarjetaAccion(
@@ -149,7 +155,7 @@ class PantallaInicio extends StatelessWidget {
                       titulo: "Ver Mapa",
                       color: Colors.blue,
                       onTap: () {
-                        // TODO: navegar a la pantalla "Mapa".
+                        Navigator.pushNamed(context, "/mapa");
                       },
                     ),
                     _TarjetaAccion(
@@ -181,7 +187,7 @@ class PantallaInicio extends StatelessWidget {
       ),
       floatingActionButton: FloatingActionButton.extended(
         onPressed: () {
-          // TODO: navegar a la pantalla "Nuevo Reporte".
+          Navigator.pushNamed(context, "/nuevo-reporte");
         },
         backgroundColor: const Color(0xFF2E7D32),
         icon: const Icon(Icons.add_a_photo),
@@ -191,8 +197,7 @@ class PantallaInicio extends StatelessWidget {
   }
 }
 
-// Clipper para el borde curvo del header. Simplemente dibuja un
-// rectángulo con una curva en la parte de abajo, usando un Path.
+// Clipper para el borde curvo del header.
 class _RecorteCurvo extends CustomClipper<Path> {
   @override
   Path getClip(Size size) {
@@ -255,8 +260,7 @@ class _DivisorVertical extends StatelessWidget {
   }
 }
 
-// Tarjeta de acceso rápido usada en el GridView (Ver Reportes, Ver
-// Mapa, Basura, Baches). InkWell le da el efecto de "tap" visual.
+// Tarjeta de acceso rápido usada en el GridView.
 class _TarjetaAccion extends StatelessWidget {
   final IconData icono;
   final String titulo;
